@@ -7,383 +7,257 @@
   </head>
   <body data-aero-hover="vibrant">
     <div class="page-wrapper">
-      <!-- начало -->
-      <main
-        id="MainContent"
-        class="content-for-layout"
-        role="main"
-        data-template="index"
-      >
-        <div id="shopify-section-template--28492643369238__main" class="shopify-section">
-          <div class="vsplash" data-splash
-       data-splash-duration="950"
-       data-splash-freq="always"
-       style="background: rgba(6, 24, 46, 0.5);">
-       <div class="splash-solo">
-        <span class="vista-spinner" aria-hidden="true" style="border-top-color: #454545; border-left-color: #454545;"></span>
-      </div>
-    </div>
-  <script>
-    /* Runs during HTML parsing, before first paint. Two jobs: move the
-       splash to <body> so it layers above the taskbar and mascot (moving a
-       node restarts its CSS animation, so it must happen exactly once,
-       here), and drop it immediately when it has already been shown this
-       visit — done before paint so there is no flash. */
-    (function () {
-      var vs = document.querySelector('[data-splash]');
-      if (!vs) return;
-      if (vs.getAttribute('data-splash-freq') === 'session') {
-        try {
-          if (sessionStorage.getItem('vista-splash-seen') === '1') { vs.remove(); return; }
-          sessionStorage.setItem('vista-splash-seen', '1');
-        } catch (e) { /* noop */ }
-      }
-      if (document.body) document.body.appendChild(vs);
-    })();
-  </script>
-  <div class="vista-desktop vhome-wide relative z-20 mx-auto flex w-full max-w-[1220px] flex-col gap-4 px-3 py-4 sm:px-5">
-  <nav class="window glass dark-glass md:hidden" aria-label="Mobile navigation" data-mobilenav hidden>
-    <div class="title-bar">
-  <div class="title-bar-text">
-    <img alt="" class="win-icon size-4" draggable="false" height="32" width="32" src="cdn/shop/t/86/assets/win-folder14a1.png?v=6277663037990935961794121360">
-Navigation
-  </div>
-  <div class="title-bar-controls">
-    <button aria-label="Minimize" type="button"></button>
-    <button aria-label="Maximize" type="button"></button>
-    <button aria-label="Close" type="button"></button>
-  </div>
-</div>
-
-    <div class="window-body has-space grid gap-1"><a class="menu-link" href="index.html">
-          <span class="flex items-center gap-2">
-            <img alt="" class="win-icon size-5" draggable="false" height="32" width="32" src="cdn/shop/t/86/assets/win-folder14a1.png?v=6277663037990935961794121360">
-            Home
-          </span>
-        </a>
-        <a class="menu-link" href="collections/all.html">
-          <span class="flex items-center gap-2">
-            <img alt="" class="win-icon size-5" draggable="false" height="32" width="32" src="cdn/shop/t/86/assets/win-folder14a1.png?v=6277663037990935961794121360">
-
-            All Products
-          </span>
-        </a></div>
-  </nav>
-
-
-<div class="grid items-start gap-4 lg:grid-cols-[minmax(0,1fr)_285px]">
-<div class="grid min-w-0 grid-cols-1 gap-4">
-
-
-
-<section class="window glass dark-glass">
-<div class="title-bar">
-<div class="title-bar-text">
-<img alt="" class="win-icon size-4" draggable="false" height="32" width="32" src="cdn/imanges/home-pc.png">
-Доклад о корпоративных сетях
-</div>
-<div class="title-bar-controls">
-  <button aria-label="Minimize" type="button"></button>
-  <button aria-label="Maximize" type="button"></button>
-  <button aria-label="Close" type="button"></button>
-</div>
-</div>
-<div class="aero-toolbar-group">
-<div class="explorer-bar">
-<div class="eb-nav">
-<span class="eb-back eb-off eb-blue" aria-hidden="true"></span>
-<span class="eb-fwd eb-off eb-grey" aria-hidden="true"></span>
-<span class="eb-recent" aria-hidden="true"></span>
-</div>
-<div class="eb-address">
-<img alt="" class="win-icon eb-loc-icon" draggable="false" height="32" width="32" src="cdn/imanges/home-pc.png">
-<span class="eb-crumbs">
-  <span class="eb-crumb">
-    <a href="index.html">Локальный диск (С:)</a>
-  </span>
-    <span class="eb-crumb">
-      <span class="eb-sep" aria-hidden="true"></span>
-    <span>доклад</span>
-    </span>
-  </span>
-    <span class="eb-drop" aria-hidden="true"></span>
-    <span class="eb-refresh" aria-hidden="true"></span>
-  </div>
-  <div class="eb-search"><span>Search Welcome Center</span><span class="eb-mag" aria-hidden="true"></span>
-  </div>
-</div>
-          <div class="command-bar" aria-label="Social media">
-            
-              <a class="command-link" href="https://example.com" rel="noreferrer" target="_blank">
-                <img alt="" class="social-img" draggable="false" height="128" width="128" src="cdn/imanges/win-info.png">
-                ссылка для копирования
-              </a>
-            
+      <!--------------- начало ---------------->
+      <div class="vista-desktop vhome-wide relative z-20 mx-auto flex w-full max-w-[1220px] flex-col gap-4 px-3 py-4 sm:px-5">
+        <div class="grid items-start gap-4 lg:grid-cols-[minmax(0,1fr)_285px]">
+          <div class="grid min-w-0 grid-cols-1 gap-4">
+          <section class="window glass dark-glass">
+            <div class="title-bar">
+              <div class="title-bar-text">
+                <img alt="" class="win-icon size-4" draggable="false" height="32" width="32" src="cdn/imanges/home-pc.png">
+                Доклад о корпоративных сетях
+              </div>
+              <div class="title-bar-controls">
+                <button aria-label="Minimize" type="button"></button>
+                <button aria-label="Maximize" type="button"></button>
+                <button aria-label="Close" type="button"></button>
+              </div>
             </div>
-        </div>
-        <div class="window-body has-space"><div class="hero-banner p-4 sm:p-5"
-            style="background-image: linear-gradient(120deg, rgba(7, 28, 52, 0.0), rgba(7, 28, 52, 0.0) 48%, rgba(7, 28, 52, 0.0)), url('cdn/imanges/banner.jpg')">
-            <div class="relative z-10 flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
-              <div class="max-w-[560px]">
-                <h1 class="text-3xl font-black leading-none tracking-normal text-white drop-shadow-[0_2px_8px_rgba(0,0,0,.5)] sm:text-4xl">
-                  Защищённые корпоративные сети и шифрованные каналы связи
-                </h1>
-
-                <p class="mt-2 flex items-center gap-1.5 text-sm font-semibold text-sky-50/95">
-                  <img alt="" class="win-icon size-4" draggable="false" height="32" width="32" src="cdn/shop/t/86/assets/win-starf5d6.png?v=107812031417388167981794121360">
-                    как фактор непрерывности бизнеспроцессов и безопасности предприятия
-                </p>
+            <div class="aero-toolbar-group">
+              <div class="explorer-bar">
+                <div class="eb-nav">
+                  <span class="eb-back eb-off eb-blue" aria-hidden="true"></span>
+                  <span class="eb-fwd eb-off eb-grey" aria-hidden="true"></span>
+                  <span class="eb-recent" aria-hidden="true"></span>
                 </div>
-              <div class="flex shrink-0 flex-wrap gap-2 sm:flex-col sm:items-stretch">
-                <a class="aero-btn aero-btn-primary" href="collections/all.html">
-                  Каталог VPN
-                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
-                </a></div>
+                <div class="eb-address">
+                  <img alt="" class="win-icon eb-loc-icon" draggable="false" height="32" width="32" src="cdn/imanges/home-pc.png">
+                  <span class="eb-crumbs">
+                    <span class="eb-crumb">
+                        <a href="index.html">Локальный диск (С:)</a>
+                      </span>
+                      <span class="eb-crumb">
+                      <span class="eb-sep" aria-hidden="true"></span>
+                      <span>доклад</span>
+                    </span>
+                  </span>
+                  <span class="eb-drop" aria-hidden="true"></span>
+                  <span class="eb-refresh" aria-hidden="true"></span>
+                </div>
+                <div class="eb-search">
+                  <span>Search Welcome Center</span>
+                  <span class="eb-mag" aria-hidden="true"></span>
+                </div>
+              </div>
+              <div class="command-bar" aria-label="Social media">
+                <a class="command-link" href="https://example.com" rel="noreferrer" target="_blank">
+                  <img alt="" class="social-img" draggable="false" height="128" width="128" src="cdn/imanges/win-info.png">
+                  ссылка для копирования
+                </a>
+              </div>
+            </div>
+            <div class="window-body has-space">
+              <div class="hero-banner p-4 sm:p-5" style="background-image: linear-gradient(120deg, rgba(7, 28, 52, 0.0), rgba(7, 28, 52, 0.0) 48%, rgba(7, 28, 52, 0.0)), url('cdn/imanges/banner.jpg')">
+                <div class="relative z-10 flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
+                  <div class="max-w-[560px]">
+                    <h1 class="text-3xl font-black leading-none tracking-normal text-white drop-shadow-[0_2px_8px_rgba(0,0,0,.5)] sm:text-4xl">
+                      Защищённые корпоративные сети и шифрованные каналы связи
+                    </h1>
+                    <p class="mt-2 flex items-center gap-1.5 text-sm font-semibold text-sky-50/95">
+                      <img alt="" class="win-icon size-4" draggable="false" height="32" width="32" src="cdn/imanges/star.png">
+                        как фактор непрерывности бизнеспроцессов и безопасности предприятия
+                    </p>
+                  </div>
+                  <div class="flex shrink-0 flex-wrap gap-2 sm:flex-col sm:items-stretch">
+                    <a class="aero-btn aero-btn-primary" href="collections/all.html">
+                    Каталог
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+          <!-- div который делит рабочий стол на две части -->
+          <div class="vhome-pair grid gap-4 xl:grid-cols-[300px_minmax(0,1fr)]"> 
+          <!-- div который делит рабочий стол на две части -->
+          <section class="window glass dark-glass">
+            <div class="title-bar">
+              <div class="title-bar-text">
+                <img alt="" class="win-icon size-4" draggable="false" height="32" width="32" src="cdn/imanges/vpn.png">
+                Virtual Private Networks
+              </div>
+              <div class="title-bar-controls">
+                <button aria-label="Minimize" type="button"></button>
+                <button aria-label="Maximize" type="button"></button>
+                <button aria-label="Close" type="button"></button>
+              </div>
+            </div>
+            <div class="aero-toolbar-group">
+              <div class="explorer-bar">
+                <div class="eb-nav">
+                  <span class="eb-back eb-off eb-blue" aria-hidden="true"></span>
+                  <span class="eb-fwd eb-off eb-grey" aria-hidden="true"></span>
+                  <span class="eb-recent" aria-hidden="true"></span>
+                </div>
+                <div class="eb-address">
+                  <img alt="" class="win-icon eb-loc-icon" draggable="false" height="32" width="32" src="cdn/imanges/vpn.png">
+                  <span class="eb-crumbs">
+                  <span class="eb-crumb">
+                    <a href="index.html">Локальный диск (С:)</a>
+                  </span>
+                  <span class="eb-crumb"><span class="eb-sep" aria-hidden="true"></span>
+                  <span class="eb-drop" aria-hidden="true"></span>
+                  <span class="eb-refresh" aria-hidden="true"></span>
+                </div>
+                <div class="eb-search">
+                  <span>Search </span>
+                  <span class="eb-mag" aria-hidden="true"></span>
+                </div>
+              </div>
+            </div>
+            <div class="window-body has-space">
+              <div class="mb-3 flex items-end justify-between gap-3">
+                <div>
+                  <h2 class="section-title text-lg sm:text-xl">
+                    <img alt="" class="win-icon size-6" draggable="false" height="32" width="32" src="cdn/imanges/vpn.png">
+                    Virtual Private Networks
+                  </h2>
+                </div>
+              </div>
+              <div class="vpair-grid grid gap-3" style="--pair-cols: 2; --pair-cols-m: 2;">
+                <article class="product-card group/card">
+                  <button class="vcard-photo relative block aspect-square w-full overflow-hidden rounded-[5px] bg-white text-left" data-product-open type="button">
+                    <img class="object-cover transition duration-500 group-hover/card:scale-[1.055]" src="cdn/imanges/wg.png" style="position:absolute;inset:0;width:100%;height:100%;color:transparent">
+                  </button>
+                    <div class="mt-2 flex flex-1 flex-col gap-2">
+                      <button class="text-left" data-product-open type="button">
+                        <h3 class="product-title text-sm font-bold text-[#172b3d]">WireGuard</h3>
+                        <div class="vcard-price flex items-center gap-2 text-sm">
+                          <span class="text-xs text-slate-500">Для малых и средних сетей</span>
+                        </div>
+                      </button>
+                    </div>
+                </article>
+                <article class="product-card group/card">
+                  <button class="vcard-photo relative block aspect-square w-full overflow-hidden rounded-[5px] bg-white text-left" data-product-open type="button">
+                    <img class="object-cover transition duration-500 group-hover/card:scale-[1.055]" src="cdn/imanges/Tailscale.png" style="position:absolute;inset:0;width:100%;height:100%;color:transparent">
+                      <div class="absolute left-2 top-2 flex flex-wrap gap-1.5"></div>
+                  </button>
+                  <div class="mt-2 flex flex-1 flex-col gap-2">
+                    <button class="text-left" data-product-open type="button">
+                      <h3 class="product-title text-sm font-bold text-[#172b3d]">Tailscale</h3>
+                      <div class="vcard-price flex items-center gap-2 text-sm">
+                        <span class="text-xs text-slate-500">Доступ по политикам</span>
+                      </div>
+                    </button>
+                  </div>
+                </article>
+                <article class="product-card group/card">
+                  <button class="vcard-photo relative block aspect-square w-full overflow-hidden rounded-[5px] bg-white text-left" data-product-open type="button">
+                    <img class="object-cover transition duration-500 group-hover/card:scale-[1.055]" src="cdn/imanges/openvpn.png" style="position:absolute;inset:0;width:100%;height:100%;color:transparent" >
+                      <div class="absolute left-2 top-2 flex flex-wrap gap-1.5"></div>
+                  </button>
+                  <div class="mt-2 flex flex-1 flex-col gap-2">
+                    <button class="text-left" data-product-open type="button">
+                      <h3 class="product-title text-sm font-bold text-[#172b3d]">OpenVPN</h3>
+                      <div class="vcard-price flex items-center gap-2 text-sm">
+                        <span class="text-xs text-slate-500">Для удаленного доступа</span>
+                      </div>
+                    </button>
+                  </div>
+                </article>
+                <article class="product-card group/card">
+                  <button class="vcard-photo relative block aspect-square w-full overflow-hidden rounded-[5px] bg-white text-left" data-product-open type="button">
+                    <img class="object-cover transition duration-500 group-hover/card:scale-[1.055]" src="cdn/imanges/IPsec.png" style="position:absolute;inset:0;width:100%;height:100%;color:transparent">
+                      <div class="absolute left-2 top-2 flex flex-wrap gap-1.5"></div>
+                  </button>
+                  <div class="mt-2 flex flex-1 flex-col gap-2">
+                    <button class="text-left" data-product-open type="button">
+                      <h3 class="product-title text-sm font-bold text-[#172b3d]">IPsec</h3>
+                      <div class="vcard-price flex items-center gap-2 text-sm">
+                        <span class="text-xs text-slate-500">Для каналов между офисамии</span>
+                      </div>
+                    </button>
+                  </div>
+                </article>
+              </div>
+            </div>
+          </section>
+        </div>
+        <div class="vhome-pair grid gap-4 xl:grid-cols-[300px_minmax(0,1fr)]"></div>
+      </div>
+      <!--боковая панель-->
+      <aside class="grid gap-3 lg:sticky lg:top-4">
+        <div class="window glass vista-gadget">
+          <div class="title-bar">
+            <div class="title-bar-text">
+              <img alt="" class="win-icon size-4" draggable="false" height="32" width="32" src="cdn/imanges/update.png">Дата и время
+            </div>
+            <div class="title-bar-controls">
+              <button aria-label="Minimize" type="button"></button>
+              <button aria-label="Maximize" type="button"></button>
+              <button aria-label="Close" type="button"></button>
+            </div>
+          </div>
+          <div class="flex items-center justify-center gap-3 p-3">
+            <div class="vista-clock" aria-hidden="true" data-live-clock>
+              <span class="clock-hand hour"></span>
+              <span class="clock-hand minute"></span>
+              <span class="clock-hand second"></span>
+              <span class="clock-pin"></span>
+            </div>
+            <div class="vista-calendar" data-live-calendar>
+              <div>mounth</div>
+              <strong>n</strong>
+              <span>day</span>
             </div>
           </div>
         </div>
-      </section>
-      
-
-      
-
-
-<div class="vhome-pair grid gap-4 xl:grid-cols-[300px_minmax(0,1fr)]"> 
-<!-- div который делит рабочий стол на две части -->
-
-
-        <section class="window glass dark-glass">
+        <!-- блок про mirai-->
+        <div class="window glass dark-glass">
           <div class="title-bar">
-  <div class="title-bar-text"><img alt="" class="win-icon size-4" draggable="false" height="32" width="32" src="cdn/imanges/vpn.png">
-Virtual Private Networks
-  </div>
-  <div class="title-bar-controls">
-    <button aria-label="Minimize" type="button"></button>
-    <button aria-label="Maximize" type="button"></button><button aria-label="Close" type="button"></button></div>
-</div>
-
-          <div class="aero-toolbar-group">
-            <div class="explorer-bar">
-  <div class="eb-nav"><span class="eb-back eb-off eb-blue" aria-hidden="true"></span><span class="eb-fwd eb-off eb-grey" aria-hidden="true"></span><span class="eb-recent" aria-hidden="true"></span>
-  </div>
-  <div class="eb-address">
-    <img alt="" class="win-icon eb-loc-icon" draggable="false" height="32" width="32" src="cdn/imanges/vpn.png">
-
-    <span class="eb-crumbs"><span class="eb-crumb"><a href="index.html">Локальный диск (С:)</a></span><span class="eb-crumb"><span class="eb-sep" aria-hidden="true"></span><span></span></span></span>
-    <span class="eb-drop" aria-hidden="true"></span>
-    <span class="eb-refresh" aria-hidden="true"></span>
-  </div>
-  <div class="eb-search"><span>Search </span><span class="eb-mag" aria-hidden="true"></span>
-  </div>
-</div>
-
+            <div class="title-bar-text">
+              <img class="win-icon size-4" draggable="false" height="32" width="32" src="cdn/imanges/mirai.png">
+              mirai.exe
+            </div>
+            <div class="title-bar-controls">
+              <button aria-label="Minimize" type="button"></button>
+              <button aria-label="Maximize" type="button"></button>
+              <button aria-label="Close" type="button"></button>
+            </div>
           </div>
           <div class="window-body has-space">
-            <div class="mb-3 flex items-end justify-between gap-3">
-              <div>
-                <h2 class="section-title text-lg sm:text-xl">
-                  <img alt="" class="win-icon size-6" draggable="false" height="32" width="32" src="cdn/imanges/vpn.png">
-
-                  Virtual Private Networks
-                </h2>
+            <div class="mb-2 flex items-center gap-2 text-sm font-bold text-[#003399]">
+              <img class="win-icon size-5" draggable="false" height="32" width="32" src="cdn/imanges/mirai.png">
+              Ботнет Mirai (2016)
+            </div>
+            <p class="mb-3 text-xs leading-relaxed text-[#222222]">
+              Вирус взламывал IoT-устройства через стандартные пароли из прошивки. Объединив их в сеть, он положил DNS-провайдера Dyn и отключил пол-интернета (Twitter, Netflix, Reddit).
+            </p>
+            <div class="progress-track">
+              <div class="progress-fill" data-gift-fill style="width: 95%">
               </div>
-            </div><div class="vpair-grid grid gap-3" style="--pair-cols: 2; --pair-cols-m: 2;"><article class="product-card group/card">
-
-
-<button class="vcard-photo relative block aspect-square w-full overflow-hidden rounded-[5px] bg-white text-left" data-product-open type="button">
-  <img 
-    alt="INTERDIMENSIONAL PAJAMAS"
-    class="object-cover transition duration-500 group-hover/card:scale-[1.055]"
-    loading="lazy"
-    src="cdn/imanges/wg.png"
-    style="position:absolute;inset:0;width:100%;height:100%;color:transparent">
-  <img
-    alt=""
-    class="absolute inset-0 object-cover opacity-0 transition duration-500 group-hover/card:opacity-100"
-    loading="lazy"
-    src="cdn/shop/files/interdimensional_onbody_sd371.png?v=1787699161&amp;width=660"
-    style="position:absolute;inset:0;width:100%;height:100%;color:transparent">
-  <div class="absolute left-2 top-2 flex flex-wrap gap-1.5">
-
-    <div class="size-tray"><span class="size-pill opacity-35 line-through">XS</span><span class="size-pill">SMALL</span><span class="size-pill">MEDIUM</span><span class="size-pill">LARGE</span><span class="size-pill">XL</span><span class="size-pill opacity-35 line-through">XXL</span></div>
-  </button>
-
-  <div class="mt-2 flex flex-1 flex-col gap-2">
-    <button class="text-left" data-product-open type="button">
-      <h3 class="product-title text-sm font-bold text-[#172b3d]">WireGuard</h3>
-      <div class="vcard-price flex items-center gap-2 text-sm">
-        <span class="text-xs text-slate-500">Для малых и средних сетей</span></div>
-    </button>
-  </div>
-</article>
-
-<article class="product-card group/card">
-  <button class="vcard-photo relative block aspect-square w-full overflow-hidden rounded-[5px] bg-white text-left" data-product-open type="button"><img
-        alt="CHAINSAW RUG"
-        class="object-cover transition duration-500 group-hover/card:scale-[1.055]"
-        loading="lazy"
-        src="cdn/imanges/Tailscale.png"
-        style="position:absolute;inset:0;width:100%;height:100%;color:transparent"
-      ><img
-        alt=""
-        class="absolute inset-0 object-cover opacity-0 transition duration-500 group-hover/card:opacity-100"
-        loading="lazy"
-        src="cdn/imanges/Tailscale.png"
-        style="position:absolute;inset:0;width:100%;height:100%;color:transparent"
-      ><div class="absolute left-2 top-2 flex flex-wrap gap-1.5"></div>
-
-    
-  </button>
-
-  <div class="mt-2 flex flex-1 flex-col gap-2">
-    <button class="text-left" data-product-open type="button">
-      <h3 class="product-title text-sm font-bold text-[#172b3d]">Tailscale</h3>
-      <div class="vcard-price flex items-center gap-2 text-sm">
-        <span class="text-xs text-slate-500">Доступ по политикам</span></div>
-    </button>
-  </div>
-</article>
-
-<article class="product-card group/card">
-  <button class="vcard-photo relative block aspect-square w-full overflow-hidden rounded-[5px] bg-white text-left" data-product-open type="button"><img
-        alt="SHOOP DA WHOOP BELT"
-        class="object-cover transition duration-500 group-hover/card:scale-[1.055]"
-        loading="lazy"
-        src="cdn/imanges/openvpn.png"
-        style="position:absolute;inset:0;width:100%;height:100%;color:transparent"
-      ><img
-        alt=""
-        class="absolute inset-0 object-cover opacity-0 transition duration-500 group-hover/card:opacity-100"
-        loading="lazy"
-        src="cdn/imanges/openvpn.png"
-        style="position:absolute;inset:0;width:100%;height:100%;color:transparent"
-      ><div class="absolute left-2 top-2 flex flex-wrap gap-1.5"></div>
-  </button>
-
-  <div class="mt-2 flex flex-1 flex-col gap-2">
-    <button class="text-left" data-product-open type="button">
-      <h3 class="product-title text-sm font-bold text-[#172b3d]">OpenVPN</h3>
-      <div class="vcard-price flex items-center gap-2 text-sm">
-        <span class="text-xs text-slate-500">Для удаленного доступа</span>
-      </div>
-    </button>
-  </div>
-</article>
-
-<article class="product-card group/card">
-  <button class="vcard-photo relative block aspect-square w-full overflow-hidden rounded-[5px] bg-white text-left" data-product-open type="button"><img
-        alt="SCARY MONSTERS FINGERBOARD"
-        class="object-cover transition duration-500 group-hover/card:scale-[1.055]"
-        loading="lazy"
-        src="cdn/imanges/IPsec.png"
-        style="position:absolute;inset:0;width:100%;height:100%;color:transparent"
-      ><img
-        alt=""
-        class="absolute inset-0 object-cover opacity-0 transition duration-500 group-hover/card:opacity-100"
-        loading="lazy"
-        src="cdn/imanges/IPsec.png"
-        style="position:absolute;inset:0;width:100%;height:100%;color:transparent"
-      ><div class="absolute left-2 top-2 flex flex-wrap gap-1.5">
-      </div>
-  </button>
-
-  <div class="mt-2 flex flex-1 flex-col gap-2">
-    <button class="text-left" data-product-open type="button">
-      <h3 class="product-title text-sm font-bold text-[#172b3d]">IPsec</h3>
-      <div class="vcard-price flex items-center gap-2 text-sm">
-        <span class="text-xs text-slate-500">Для каналов между офисамии</span></div>
-    </button>
-  </div>
-</article>
-</div>
-</div>
-</section>
-</div>
-
-      <div class="vhome-pair grid gap-4 xl:grid-cols-[300px_minmax(0,1fr)]">
-      </div>
-    </div>
-
-    <!--боковая панель-->
-    
-    <aside class="grid gap-3 lg:sticky lg:top-4">
-      <div class="window glass vista-gadget">
-        <div class="title-bar">
-  <div class="title-bar-text"><img alt="" class="win-icon size-4" draggable="false" height="32" width="32" src="cdn/shop/t/86/assets/win-control7f6b.png?v=178566368973613667611794121360">
-Время
-  </div>
-  <div class="title-bar-controls">
-    <button aria-label="Minimize" type="button"></button>
-    <button aria-label="Maximize" type="button"></button><button aria-label="Close" type="button"></button></div>
-</div>
-
-        <div class="flex items-center justify-center gap-3 p-3">
-          <div class="vista-clock" aria-hidden="true" data-live-clock>
-            <span class="clock-hand hour"></span>
-            <span class="clock-hand minute"></span>
-            <span class="clock-hand second"></span>
-            <span class="clock-pin"></span>
-          </div>
-          <div class="vista-calendar" data-live-calendar>
-            <div>Ноябрь</div>
-            <strong>9</strong>
-            <span>Monday</span>
+            </div>
+            <p class="mt-1.5 text-xs font-medium text-[#737373]" data-gift-label>
+              Пик атаки на Dyn: ~1.2 Тбит/сек
+            </p>
+            <div class="mt-3 grid grid-cols-2 gap-2 text-center">
+              <a class="status-tile" href="https://zakird.com/papers/mirai.pdf" target="_blank" rel="noopener noreferrer">
+                <span>62</span>
+                заводских<br>пароля
+              </a>
+              <a class="status-tile" href="https://zakird.com/papers/mirai.pdf" target="_blank" rel="noopener noreferrer">
+                <span>~600к</span>
+                зараженных устройств
+              </a>
+            </div>
           </div>
         </div>
-      </div>
-
-      <!-- блок про mirai-->
-<div class="window glass dark-glass">
-  <div class="title-bar">
-    <div class="title-bar-text">
-      <img alt="" class="win-icon size-4" draggable="false" height="32" width="32" src="cdn/imanges/mirai.png">
-      mirai.exe
-    </div>
-    <div class="title-bar-controls">
-      <button aria-label="Minimize" type="button"></button>
-      <button aria-label="Maximize" type="button"></button>
-      <button aria-label="Close" type="button"></button>
-    </div>
-  </div>
-
-  <div class="window-body has-space">
-    <div class="mb-2 flex items-center gap-2 text-sm font-bold text-[#003399]">
-      <img alt="" class="win-icon size-5" draggable="false" height="32" width="32" src="cdn/imanges/mirai.png">
-      Ботнет Mirai (2016)
-    </div>
-
-    <p class="mb-3 text-xs leading-relaxed text-[#222222]">
-      Вирус взламывал IoT-устройства через стандартные пароли из прошивки. Объединив их в сеть, он положил DNS-провайдера Dyn и отключил пол-интернета (Twitter, Netflix, Reddit).
-    </p>
-
-
-    <div class="progress-track">
-      <div class="progress-fill" data-gift-fill style="width: 95%"></div>
-    </div>
-    <p class="mt-1.5 text-xs font-medium text-[#737373]" data-gift-label>
-      Пик атаки на Dyn: ~1.2 Тбит/сек
-    </p>
-    <div class="mt-3 grid grid-cols-2 gap-2 text-center">
-      <a class="status-tile" href="https://zakird.com/papers/mirai.pdf" target="_blank" rel="noopener noreferrer">
-        <span>62</span>
-        заводских <br>пароля
-      </a>
-      <a class="status-tile" href="https://zakird.com/papers/mirai.pdf" target="_blank" rel="noopener noreferrer">
-        <span>~600к</span>
-        зараженных устройств
-      </a>
-    </div>
-  </div>
-</div>
-<!-- блок про mirai-->
-
-</aside>
-</div>
-</div>
-</div>
-      </main>
+        <!-- блок про mirai-->
+      </aside>
       <!--  конец -->
     </div>
-  <script src="cdn/cssjs/shell.js"></script>
+    <script src="cdn/cssjs/shell.js"></script>
   </body>
 </html>
