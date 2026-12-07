@@ -91,6 +91,6 @@
   wrapper.insertAdjacentHTML('afterbegin', '<div id="header-group">' + HEADER + '</div>');
   wrapper.insertAdjacentHTML('beforeend', '<footer>' + FOOTER + '</footer>');
   var theme = document.createElement('script');
-  theme.src = 'cdn/shop/t/86/assets/xyled-app6bd6.js';
+  theme.src = '/cdn/shop/t/86/assets/xyled-app6bd6.js';
   document.body.appendChild(theme);
 })();
