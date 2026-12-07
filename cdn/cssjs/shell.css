@@ -141,3 +141,9 @@
   background: linear-gradient(180deg, #4e4e4e, #1a1a1a);
   border-color: #6c6c6c;
 }
+
+/* Ссылки-кнопки карточек (<a role="button">): выглядят как обычная <button> темы 7.css */
+a[data-product-open] {
+  text-decoration: none;
+  cursor: default;
+}
