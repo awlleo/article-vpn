@@ -3,11 +3,11 @@
    Скрипт стоит в конце <body>: собирает оболочку, затем подключает скрипт темы. */
 (function () {
   'use strict';
-  var ASSETS = 'cdn/imanges/';
+  var ASSETS = '/cdn/imanges/';
   var PAGES = [                     // единый список: панель задач + «Пуск» + рабочий стол
-    { href: 'index.html', icon: 'home-pc.png', taskbar: 'Доклад',        menu: 'Этот доклад',  desktop: 'Этот доклад'  },
-    { href: 'text.html', icon: 'article.png', taskbar: 'Текст статьи', menu: 'Текст статьи', desktop: 'Текст Статьи' },
-    { href: 'tailscale.html', icon: 'Tailscale.png', taskbar: 'tailscale', menu:'tailscale', desktop: 'Tailscale.exe'}
+    { href: '/index.html', icon: 'home-pc.png', taskbar: 'Доклад',        menu: 'Этот доклад',  desktop: 'Этот доклад'  },
+    { href: '/text.html', icon: 'article.png', taskbar: 'Текст статьи', menu: 'Текст статьи', desktop: 'Текст Статьи' },
+    { href: '/catalog/tailscale.html', icon: 'Tailscale.png', taskbar: 'tailscale', menu:'tailscale', desktop: 'Tailscale.exe'}
   ];
 
 
