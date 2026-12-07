@@ -94,3 +94,16 @@
   theme.src = '/cdn/shop/t/86/assets/xyled-app6bd6.js';
   document.body.appendChild(theme);
 })();
+// Window controls
+document.addEventListener("click", function (e) {
+  var btn = e.target.closest(".title-bar-controls button");
+  if (!btn) return;
+
+  var url = btn.getAttribute("data-close-url");
+  if (!url) return;
+
+  e.preventDefault();
+  e.stopPropagation();
+
+  window.location.assign(url);
+}, true);
