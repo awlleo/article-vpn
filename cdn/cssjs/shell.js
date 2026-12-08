@@ -7,7 +7,7 @@
   var PAGES = [                     // единый список: панель задач + «Пуск» + рабочий стол
     { href: '/index.html', icon: 'home-pc.png', taskbar: 'Доклад',        menu: 'Этот доклад',  desktop: 'Этот доклад'  },
     { href: '/text.html', icon: 'article.png', taskbar: 'Текст статьи', menu: 'Текст статьи', desktop: 'Текст Статьи' },
-    { href: '/catalog/tailscale.html', icon: 'Tailscale.png', taskbar: 'tailscale', menu:'tailscale', desktop: 'Tailscale.exe'}
+    { href: '/catalog/all.html', icon: 'package.png', taskbar: 'Каталог', menu:'Каталог', desktop: 'Каталог'}
   ];
 
 
